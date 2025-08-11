@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+   <channel>
+      <title>Microsiervos</title>
+      <link>https://www.microsiervos.com</link>
+      <description>Weblog acerca de ciencia, tecnología, internet y mucho más</description>
+      <language>es</language>
+      <copyright>Copyright 2023</copyright>
+      <lastBuildDate>Tue, 31 Jan 2023 01:22:48 +0100</lastBuildDate>
+      <generator>https://movabletype.com/</generator>
+      <docs>https://cyber.harvard.edu/rss/rss.html</docs> 
+      <atom:link href="https://www.microsiervos.com/index.xml" rel="self" type="application/rss+xml" />
+      
+      <item>
+      <title>«Explícamelo como si tuviera 5 años» llega al terreno de la inteligencia artificial con GPT-3 detrás</title>
+<author>alvy@microsiervos.com (Alvy)</author>
+         <description><![CDATA[<p class="imagen" style="text-align:center;"><img style="aspect-ratio:1000/572; width:100%; filter: brightness(.95);" loading="lazy" src="https://img.microsiervos.com/images2023/HowToPlayCricket.jpg" alt="ELI5" title="ELI5" /></p>
+
+<p>Lejos de ser ofensiva, la frase <strong>«explícamelo como si tuviera 5 años»</strong> es una forma divertida y popularizada en series y películas para pedir a alguien <strong>que te explique algo complejo de forma sencilla</strong>. En inglés se suele abreviar como ELI5 <em>(Explain it to me Like I'm 5)</em> y es una forma de repreguntar tan popular que uno de los foros más populares de Reddit se llama precisamente así: <a href="https://www.reddit.com/r/explainlikeimfive/">/r/ExplainLikeImFive</a>.   </p>
+
+<p>Ahora <a href="https://twitter.com/o_lalonde">Oli</a> ha creado <a href="https://eli5.gg/"><strong>ELI5.gg</strong></a> que es una especie de <strong>adaptar de preguntas complicadas para que GPT-3 las responda</strong> precisamente al estilo «como para que un niño de 5 años entienda la respuesta». Me recordó un poco a la serie de <em>Wired</em> sobre <a href="https://www.microsiervos.com/archivo/ciencia/ciencia-tecnologia-cinco-niveles-de-dificultad-wired.html">cuestiones complicadas explicadas en cinco niveles de dificultad</a>.</p>
+
+<p>Entre otras cosas, probé con <a href="https://eli5.gg/How%20to%20play%20cricket%3F">cómo jugar al cricket</a> –que siempre me ha resultado un misterio– pero no me aclaró gran cosa más allá de que se parece al béisbol. Otras preguntas como <a href="https://eli5.gg/How%20GPS%20work%3F">cómo funciona un GPS</a> las explica mejor, aunque sin grandes detalles, porque tal vez no deba entrar en ellos para no complicarlo todo. Finalmente me gustó la explicación de <a href="https://eli5.gg/how%20can%20you%20remove%20a%20bullet%20from%20your%20body%3F">cómo extraerte una bala del cuerpo</a>, que no sólo comienza por «Lo mejor es ir a ver a un médico» sino que es bastante correcta. ¡Ah! Sólo funciona en inglés, todavía no sabe castellano como ChatGPT.</p>
+
+<p>Según cuenta su creador las respuestas se guardan de modo que cuando alguien vuelve a preguntar lo mismo se utiliza la versión guardada en la base de datos y así no hay que regenerarla una y otra vez. Una idea curiosa que da una idea del tipo de aplicaciones útiles que se pueden crear utilizando IAs y modificando la forma de dialogar con ellas.</p>
+
+<p>Relacionado:</p>
+
+<ul>
+<li><a href="https://www.microsiervos.com/archivo/ciencia/ciencia-tecnologia-cinco-niveles-de-dificultad-wired.html">Ciencia y tecnología explicadas en cinco niveles de dificultad</a></li>
+<li><a href="https://www.microsiervos.com/archivo/ciencia/mecanica-cuantica-5-anyos.html">Mecánica cuántica para niños de 5 años</a></li>
+</ul>
+]]>
+<![CDATA[<p><a href="https://www.microsiervos.com/archivo/internet/explicamelo-como-si-tuviera-5-anyos-inteligencia-artificial-gpt-3.html"># Enlace Permanente</a></p>]]>
+
+</description>
+         <link>https://www.microsiervos.com/archivo/internet/explicamelo-como-si-tuviera-5-anyos-inteligencia-artificial-gpt-3.html</link>
+         <guid isPermaLink="true">https://www.microsiervos.com/archivo/internet/explicamelo-como-si-tuviera-5-anyos-inteligencia-artificial-gpt-3.html</guid>
+         <category>Internet</category>
+         <pubDate>Tue, 31 Jan 2023 01:22:48 +0100</pubDate>
+         <!-- ItemID 154927 -->
+      </item>
+      
+      <item>
+      <title>El rover Perseverance termina su primer depósito de muestras sobre el suelo de Marte</title>
+<author>wicho@microsiervos.com (Wicho)</author>
+         <description><![CDATA[<p class="imagen"><a href="https://mars.nasa.gov/resources/27262/perseverances-three-forks-sample-depot-selfie/"><img style="aspect-ratio:16/9; width:100%;" loading="lazy" src="https://img.microsiervos.com/images2023/PerseveranceSelfieConDecimoTuboMuestras.jpg" alt="Selfie de Perseverance con el décimo tubo de muestras justo detrás de él; se puede seguir el recorrido que ha ido haciendo en los últimos días por las huellas de sus ruedas. Al fondo, el horizonte marciano" title="Y con este hacen diez"></a><br><cite>Selfie de Perseverance con el décimo tubo de muestras. Si abres la imagen en grande seguramente serás capaz de ver el tubo número 9 – NASA/JPL-Caltech</cite></p>
+
+<p class="imagen"><a href="https://twitter.com/mars_stu/status/1620008929555271682"><img style="aspect-ratio:16/9; width:100%;" loading="lazy" src="https://img.microsiervos.com/images2023/PerseveranceDecimoTuboMuestrasEnSuelo.jpg" alt="Un tubo de muestras sobre la superficie de Marte a la sombra del cuerpo de Perseverance y entre sus ruedas" title="Y con este hacen diez"></a><br><cite>El décimo tubo de muestras sobre la superficie de Marte visto por la cámara Watson del rover – NASA/JPL-Caltech/S Atkinson</cite></p>
+
+<p>El tubo de muestras que se ve en la imagen de arriba es <strong>el décimo</strong> que el rover Perseverance ha dejado caer sobre la superficie de Marte. Eso quiere decir que <a href="https://mars.nasa.gov/news/9337/nasas-perseverance-rover-completes-mars-sample-depot/"><strong>el primer depósito de muestras de la misión ya está terminado</strong></a>. El primer tubo había sido depositado <a href="https://www.microsiervos.com/archivo/ciencia/perseverance-tubo-muestras-suelo-marte.html">a finales de diciembre</a>.</p>
+
+<p class="imagen"><a href="https://www.jpl.nasa.gov/images/pia25678-a-map-of-perseverances-depot-samples"><img style="aspect-ratio:16/9; width:100%;" loading="lazy" src="https://img.microsiervos.com/images2022/PerseveranceDepositoThreeForks.jpg" alt="Foto satélite de la superficie de Marte con un plano superpuesto de la zona de depósito de muestras; hay una descripción más detallada en el «pie de foto»" title="Mi tesooooroooo…"></a><br><cite>Este mapa muestra la disposición de los lugares donde Perseverance ha dejado caer los 10 tubos muestras. Los círculos naranjas representan las zonas de aterrizaje de los helicópteros; los puntos amarillos indican la ubicación exacta de cada tubo; las líneas azules indican el recorrido del rover de un punto de depósito a otro –  NASA/JPL-Caltech</cite></p>
+
+<p>El <strong>Plan A</strong> es que en el futuro Perseverance se acerque a pasar los tubos de muestras que lleve en su interior a un aterrizador que a su vez los meterá en un cohete que los pondrá en órbita dentro de un contenedor que otra nave recogerá para traer a tierra, dónde esas muestras serán analizadas con todo el cariño del mundo. Sí, la frase es larga. Pero el <a href="https://www.microsiervos.com/archivo/espacio/nasa-esa-simplifican-mision-retorno-muestras-marte-eliminando-rover.html">plan para traer las muestras a la Tierra</a> también es largo. Y con muchos pasos que pueden fallar.</p>
+
+<p>Por eso hay un <strong>Plan B</strong>, que es que si Perseverance no puede transferir los tubos de muestras al aterrizador del cohete unos <a href="https://www.microsiervos.com/archivo/espacio/helicoptero-ingenuity-40-vuelos-marte.html">pequeños helicópteros similares a Ingenuity</a> irán a buscar los tubos de muestra que haya dejado sobre el suelo. Es ese el motivo de que el rover hasta ahora haya recogido las muestras por duplicado: una para quedársela a bordo y otra para dejarla en el suelo.</p>
+
+<p class="imagen"><a href="https://www.jpl.nasa.gov/images/pia25678-a-map-of-perseverances-depot-samples"><img style="aspect-ratio:16/9; width:100%;" loading="lazy" src="https://img.microsiervos.com/images2023/PerseveranceHelicopteroRecogiendoTbubos.jpg" alt="Uno de los helicópteros de recogida de muestras posado sobre la superficie de Marte con un tubo en su brazo de recogida y otro en el suelo" title="El gaaaaaaaaancho (o casi)"></a><br><cite>Impresión artística de uno de los helicópteros del Plan B recogiendo uno de los tubos de muestras; aunque en el MundoReal™ no se encontrará dos tubos tan próximos uno del otro –  NASA/JPL-Caltech</cite></p>
+
+<p>Terminada esta importantísima tarea Perseverance emprenderá ahora camino hacia <strong>zonas más altas del delta del río Neretva</strong> para seguir estudiando el pasado de nuestro vecino.</p>
+
+<p>Relacionado,</p>
+
+<ul>
+<li><a href="https://www.microsiervos.com/archivo/espacio/perseverance-ingenuity-un-ano-marte.html">El rover Perseverance y el helicóptero Ingenuity cumplen un año en Marte</a></li>
+<li><a href="https://www.microsiervos.com/archivo/espacio/inenuity-sobrevive-invierno-marte-vuelve-volar.html">El helicóptero Ingenuity sobrevive a lo peor del invierno marciano y vuelve a volar</a></li>
+<li><a href="https://www.microsiervos.com/archivo/ciencia/perseverance-primera-muestra-regolito-marciano.html">Perseverance recoge su primera muestra de regolito marciano</a></li>
+<li><a href="https://www.microsiervos.com/archivo/espacio/arebrowser-imagenes-marte-navegador.html">Areobrowser, una web para ver cómodamente las imágenes que los vehículos de la NASA mandan desde Marte en tu navegador</a></li>
+</ul>]]>
+<![CDATA[<p><a href="https://www.microsiervos.com/archivo/ciencia/perseverance-termina-primer-deposito-muestras-marte.html"># Enlace Permanente</a></p>]]>
+
+</description>
+         <link>https://www.microsiervos.com/archivo/ciencia/perseverance-termina-primer-deposito-muestras-marte.html</link>
+         <guid isPermaLink="true">https://www.microsiervos.com/archivo/ciencia/perseverance-termina-primer-deposito-muestras-marte.html</guid>
+         <category>Ciencia</category>
+         <pubDate>Mon, 30 Jan 2023 19:00:00 +0100</pubDate>
+         <!-- ItemID 154926 -->
+      </item>
+      
+   </channel>
+</rss>
